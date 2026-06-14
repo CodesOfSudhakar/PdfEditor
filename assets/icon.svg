@@ -1,0 +1,42 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16c1ad"/>
+      <stop offset="1" stop-color="#0d8c80"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#0a3f3a" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- app tile -->
+  <rect x="0" y="0" width="1024" height="1024" rx="216" fill="url(#bg)"/>
+
+  <!-- document sheet with a folded top-right corner -->
+  <g filter="url(#sh)">
+    <path d="M 318 250
+             H 600
+             L 730 380
+             V 752
+             a 34 34 0 0 1 -34 34
+             H 352
+             a 34 34 0 0 1 -34 -34
+             V 284
+             a 34 34 0 0 1 34 -34 Z"
+          fill="#ffffff"/>
+    <!-- folded corner -->
+    <path d="M 600 250 L 730 380 H 600 Z" fill="#9bece0"/>
+    <path d="M 600 250 L 730 380" stroke="#0d8c80" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  </g>
+
+  <!-- text lines -->
+  <g stroke="#334155" stroke-width="26" stroke-linecap="round">
+    <line x1="386" y1="452" x2="662" y2="452"/>
+    <line x1="386" y1="524" x2="662" y2="524"/>
+    <line x1="386" y1="668" x2="586" y2="668"/>
+  </g>
+
+  <!-- teal highlight over one line (nod to the highlight feature) -->
+  <rect x="372" y="578" width="234" height="44" rx="10" fill="#14b8a6" opacity="0.38"/>
+  <line x1="386" y1="600" x2="592" y2="600" stroke="#334155" stroke-width="26" stroke-linecap="round"/>
+</svg>
