@@ -2,7 +2,8 @@
   "name": "elegant-pdf-editor",
   "version": "1.0.0",
   "description": "A simple, modern and elegant desktop PDF editor",
-  "author": "sudhakar",
+  "author": "Sudhakar Sukumar",
+  "license": "MIT",
   "main": "electron/main.cjs",
   "scripts": {
     "dev:vite": "vite",
